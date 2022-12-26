@@ -12,16 +12,6 @@ Although untested, these instructions may apply to any browser derived from eith
 
 This guide also provides instructions for enabling Chromium’s web developer tools on Discord’s desktop client. From there, you may continue with either set of instructions for Chromium.
 
-**Index**
-
- * [Chromium (Network Monitor Method)](#chromium-network-monitor-method)
- * [Chromium (Storage Inspector Method)](#chromium-storage-inspector-method)
- * [Firefox (Network Monitor Method)](#firefox-network-monitor-method)
- * [Firefox (Storage Inspector Method)](#firefox-storage-inspector-method)
- * [Enabling DevTools on the Discord Client](#enabling-devtools-on-the-discord-client)
-   * [Via `settings.json`](#via-settingsjson)
-   * [Via Settings Menu (BetterDiscord Only)](#via-settings-menu-betterdiscord-only)
-
 ## Chromium (Network Monitor Method)
 
 1. <img width="800" align="right" src="https://i.imgur.com/7yNGU4h.png" />Using Chromium, navigate to discord.com and login.
