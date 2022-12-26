@@ -14,12 +14,12 @@ This guide also provides instructions for enabling Chromium’s web developer to
 
 ## Chromium (Network Monitor Method)
 
-1. <img width="500" align="right" src="https://i.imgur.com/7yNGU4h.png" />Using Chromium, navigate to discord.com and login.
+1. Using Chromium, navigate to discord.com and login.<img width="500" align="right" src="https://i.imgur.com/7yNGU4h.png" />
 
 <br clear="right" />
 <br />
 
-2. <img width="500" align="right" src="https://i.imgur.com/zdDwIT5.jpg" />Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> (or <kbd>Cmd</kbd>+<kbd>Opt</kbd>+<kbd>I</kbd> on macOS). Chrome's [DevTools](https://developer.chrome.com/docs/devtools/overview) tools will display.
+2. Press <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>I</kbd> (or <kbd>Cmd</kbd>+<kbd>Opt</kbd>+<kbd>I</kbd> on macOS). Chrome's [DevTools](https://developer.chrome.com/docs/devtools/overview) tools will display.<img width="500" align="right" src="https://i.imgur.com/zdDwIT5.jpg" />
 
 <br clear="right" />
 <br />
