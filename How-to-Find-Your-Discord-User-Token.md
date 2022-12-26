@@ -14,7 +14,7 @@ This guide also provides instructions for enabling Chromium’s web developer to
 
 ## Chromium (Network Monitor Method)
 
-1. <img width="400" align="right" src="https://i.imgur.com/7yNGU4h.png" />Using Chromium, navigate to discord.com and login.
+1. <img width="500" align="right" src="https://i.imgur.com/7yNGU4h.png" />Using Chromium, navigate to discord.com and login.
 
 <br clear="right" />
 <br />
